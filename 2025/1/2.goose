@@ -1,5 +1,4 @@
 import lib from "../../lib";
-import math;
 
 fn solve(input: u8[:]) -> i64 {
   var result = 0;
@@ -10,12 +9,12 @@ fn solve(input: u8[:]) -> i64 {
     const amount = parse_int(it[1..]);
 
     if direction == -1 {
-      result += floor((100 - value + amount) / 100.0) as i64;
+      result += (100 - value + amount) / 100;
       if value == 0 {
         result -= 1;
       }
     } else {
-      result += floor((value + amount) / 100.0) as i64;
+      result += (value + amount) / 100;
     }
 
     value = (value + direction * amount) % 100;
