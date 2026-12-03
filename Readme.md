@@ -2,6 +2,15 @@
 
 Advent of Code
 
+## run
+
+run.sh runs solutions with autocomplete support for zsh
+
+```bash
+source autocomplete.sh
+./run.sh goose 2026/2/2.goose
+```
+
 ## [2026](https://adventofcode.com/2026)
 
 - Day 1 - 1
