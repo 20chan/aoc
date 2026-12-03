@@ -32,7 +32,9 @@ source autocomplete.sh
 
 - Day 1 - 1
   - TypeScript
+  - Goose
 - Day 1 - 2
+  - Goose
 - Day 2 - 1
   - TypeScript
 - Day 2 - 2
