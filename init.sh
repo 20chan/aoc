@@ -3,7 +3,7 @@
 set -ex
 
 ts() {
-  npm install --no-save @types/node
+  npm install --no-save @types/node tsx
 }
 
 until [ "$#" == 0 ]; do
