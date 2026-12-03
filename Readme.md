@@ -14,3 +14,13 @@ Advent of Code
   - Goose
 - Day 2 - 2
   - Goose
+
+## [2025](https://adventofcode.com/2025)
+
+- Day 1 - 1
+  - TypeScript
+- Day 1 - 2
+- Day 2 - 1
+  - TypeScript
+- Day 2 - 2
+  - TypeScript
