@@ -1,22 +1,16 @@
 import dictionary;
-import os;
+import lib from "../lib";
 
 struct Entry {
   value: i64,
   count: u64,
 }
 
-fn main() {
+fn solve(input: u8[:]) {
   var items: Entry[>..] = [];
-
   var indices = dictionary<i64, i64> {};
 
-  var file: u8[>..] = [];
-  if !read_file("input", file) {
-    return;
-  }
-
-  each_split(file, '\n') {
+  each_split(input, '\n') {
     let x, result = parse_int(it);
     if result {
       var index = indices.get(x);
@@ -37,5 +31,16 @@ fn main() {
     result *= x.value;
   }
 
-  print(result);
+  return result;
+}
+
+fn main() {
+  test();
+  print(solve(input()));
+}
+
+fn test() {
+  let input: u8[>..] = "";
+  join(input, "57 57 55 57 76 78 57 45 43 78 43 76 43 78 57 45 57 76 43 43 76".split(' '), "\n");
+  expect(input, 186276, solve);
 }
