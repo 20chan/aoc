@@ -23,6 +23,10 @@ source autocomplete.sh
   - Goose
 - Day 2 - 2
   - Goose
+- Day 3 - 1
+  - Goose
+- Day 3 - 2
+  - Goose
 
 ## [2025](https://adventofcode.com/2025)
 
