@@ -1,5 +1,5 @@
 import dictionary;
-import lib from "../lib";
+import lib from "../../lib";
 
 struct Entry {
   value: i64,

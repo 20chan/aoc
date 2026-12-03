@@ -1,4 +1,4 @@
-import lib from "../lib";
+import lib from "../../lib";
 
 const COLORS: u8[6] = ['r', 'o', 'y', 'g', 'b', 'v'];
 
