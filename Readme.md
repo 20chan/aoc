@@ -27,6 +27,14 @@ source autocomplete.sh
   - Goose
 - Day 3 - 2
   - Goose
+- Day 4 - 1
+  - Goose
+- Day 4 - 2
+  - Goose
+- Day 5 - 1
+  - Goose
+- Day 5 - 2
+  - Goose
 
 ## [2025](https://adventofcode.com/2025)
 
