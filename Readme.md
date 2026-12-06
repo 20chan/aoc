@@ -35,6 +35,10 @@ source autocomplete.sh
   - Goose
 - Day 5 - 2
   - Goose
+- Day 6 - 1
+  - Goose
+- Day 6 - 2
+  - Goose
 
 ## [2025](https://adventofcode.com/2025)
 
@@ -45,5 +49,7 @@ source autocomplete.sh
   - Goose
 - Day 2 - 1
   - TypeScript
+  - Goose
 - Day 2 - 2
   - TypeScript
+  - Goose
